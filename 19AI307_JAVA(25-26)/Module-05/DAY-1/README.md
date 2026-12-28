@@ -25,12 +25,7 @@ To write a Java program to demonstrate **reading input using InputStreamReader a
 
 ## PROGRAM:
 
-```java
-/*
-Program to implement InputStreamReader using Java
-Developed by: N.NAVYA SREE
-RegisterNumber: 212223040138
-*/
+```
 
 import java.io.*;
 
