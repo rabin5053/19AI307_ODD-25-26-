@@ -35,12 +35,7 @@ To write a Java program to demonstrate **thread synchronization** using `synchro
 
 ## PROGRAM:
 
-```java
-/*
-Program to implement Multithreading Synchronization using Java
-Developed by: N.NAVYA SREE
-RegisterNumber: 212223040138
-*/
+```
 
 import java.util.*;
 
