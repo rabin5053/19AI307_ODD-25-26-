@@ -4,7 +4,7 @@
 Write a method int cube(int x) that calls a method int square(int x) internally to calculate the cube as x * square(x).
 
 ## AIM:
-To write a Java program that defines a method cube(int x) which internally calls the method square(int x) to compute the cube of a number.
+To write a Java program that defines a method cube(int x) which internally calls the method square(int x) to compute the cubev of a number.
 
 ## ALGORITHM :
 1. Define a class demo with two methods:
