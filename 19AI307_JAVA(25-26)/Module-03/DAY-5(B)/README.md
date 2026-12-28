@@ -17,15 +17,7 @@ To write a Java program to find the largest digit in a given number using Wrappe
 8. Stop the program.
 
 ## PROGRAM:
- ```
-/*
-Program to implement a Wrapper Class using Java
-Developed by: N.NAVYA SREE
-RegisterNumber:212223040138
-*/
-```
 
-## SOURCE CODE:
 ```
 import java.util.Scanner;
 
