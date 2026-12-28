@@ -24,13 +24,7 @@ To write a Java program that demonstrates the use of variables, data types, oper
 8.	End the program.
 
 ## PROGRAM:
- ```
-/*
-Program to implement variables and Operators using Java
-Developed by: N.NAVYA SREE
-Register Number:212223040138
-*/
-```
+
 
 ## Sourcecode.java:
 ```
