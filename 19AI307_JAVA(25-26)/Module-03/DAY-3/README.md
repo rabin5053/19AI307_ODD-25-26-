@@ -32,15 +32,7 @@ ArcadeGame and PuzzleGame, each implementing its own scoring logic.
 5. End the program.
 
 ## PROGRAM:
- ```
-/*
-Program to implement a conditional statement using Java
-Developed by:N.NAVYA SREE
-RegisterNumber:  212223040138
-*/
-```
-
-## SOURCE CODE:
+ 
 ```
 import java.util.*;
 
