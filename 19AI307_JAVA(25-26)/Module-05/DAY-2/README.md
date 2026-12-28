@@ -28,12 +28,7 @@ To write a Java program to demonstrate **object serialization and deserializatio
 
 ## PROGRAM:
 
-```java
-/*
-Program to implement Serialization and Deserialization using Java
-Developed by: N.NAVYA SREE
-RegisterNumber: 212223040138
-*/
+```
 
 import java.io.*;
 import java.util.*;
