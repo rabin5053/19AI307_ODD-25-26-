@@ -20,15 +20,7 @@ To write a Java program demonstrating Composition and Abstract Factory Pattern b
 9. Stop the program.
 
 ## PROGRAM:
- ```
-/*
-Program to implement a Composition Concepts in Java
-Developed by: N.NAVYA SREE
-RegisterNumber:212223040138
-*/
-```
 
-## SOURCE CODE:
 ```
 import java.util.Scanner;
 
