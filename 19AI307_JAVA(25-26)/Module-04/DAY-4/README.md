@@ -29,12 +29,8 @@ To write a Java program to demonstrate the **Abstract Factory Design Pattern** b
 
 ## PROGRAM:
 
-```java
-/*
-Program to implement Abstract Factory Pattern using Java
-Developed by:N.NAVYA SREE
-RegisterNumber: 212223040138
-*/
+```
+
 
 import java.util.Scanner;
 
