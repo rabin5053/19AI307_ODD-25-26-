@@ -28,12 +28,8 @@ To write a Java program to demonstrate **file handling using FileWriter and Buff
 
 ## PROGRAM:
 
-```java
-/*
-Program to implement File Handling using Java
-Developed by: N.NAVYA SREE
-RegisterNumber: 212223040138
-*/
+```
+
 
 import java.io.*;
 import java.util.Scanner;
