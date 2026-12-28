@@ -27,15 +27,7 @@ To develop a Java program that decides whether a vehicle can move or must stop b
 8. End the program.
 
 ## PROGRAM:
-  ```
-/*
-Program to implement a conditional statement using Java
-Developed by: N.NAVYA SREE
-RegisterNumber:  212223040138
-*/
-```
 
-## SOURCE CODE:
 ```
 import java.util.*;
 
