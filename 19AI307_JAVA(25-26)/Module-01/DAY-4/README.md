@@ -26,15 +26,7 @@ To write a Java program that reads an array of integers and finds the index of a
 
 
 ## PROGRAM:
- ```
-/*
-Program to implement a Array concept using Java
-Developed by: N.NAVYA SREE
-Register Number:212223040138
-*/
-```
 
-## SOURCE CODE:
 ```
 import java.util.Scanner;
 
