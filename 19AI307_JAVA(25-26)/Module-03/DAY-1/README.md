@@ -49,15 +49,7 @@ To build an inheritance-based Java program that calculates the final price of go
 
 
 ## PROGRAM:
- ```
-/*
-Program to implement a Inheritance and Aggregation using Java
-Developed by: N.NAVYA SREE
-Register Number:212223040138
-*/
-```
 
-## SOURCE CODE:
 ```
 import java.util.Scanner;
 import java.text.DecimalFormat;
