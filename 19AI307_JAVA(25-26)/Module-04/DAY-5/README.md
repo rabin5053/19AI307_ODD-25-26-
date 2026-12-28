@@ -31,13 +31,7 @@ To write a Java program to demonstrate the **Observer Pattern**, where multiple 
 
 ## PROGRAM:
 
-```java
-/*
-Program to implement Behaviour Pattern using Java (Observer Pattern)
-Developed by: N.NAVYA SREE
-RegisterNumber: 212223040138
-*/
-
+```
 import java.util.*;
 
 interface Observer {
