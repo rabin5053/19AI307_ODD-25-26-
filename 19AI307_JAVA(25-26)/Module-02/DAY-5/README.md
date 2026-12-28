@@ -29,15 +29,7 @@ To create an Employee class where the display() method returns the current objec
 
 
 ## PROGRAM:
- ```
-/*
-Program to implement a Access Modifiers using Java
-Developed by: N.NAVYA SREE
-Register Number:212223040138
-*/
-```
 
-## SOURCE CODE:
 ```
 import java.util.Scanner;
 
