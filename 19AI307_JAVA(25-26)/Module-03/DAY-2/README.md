@@ -23,15 +23,7 @@ To create a Java program demonstrating method overriding by defining a base clas
 
 
 ## PROGRAM:
- ```
-/*
-Program to implement a Polymorphism using Java
-Developed by: N.NAVYA SREE
-Register Number:212223040138
-*/
-```
 
-## SOURCE CODE:
 ```
 import java.util.Scanner;
 
