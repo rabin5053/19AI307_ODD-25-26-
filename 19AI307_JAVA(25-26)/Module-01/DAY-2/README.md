@@ -41,15 +41,7 @@ To write a Java program that uses conditional statements to determine the state 
 12. End the program.
 
 ## PROGRAM:
- ```
-/*
-Program to implement a conditional statement using Java
-Developed by: N.NAVYA SREE
-Register Number:212223040138
-*/
-```
 
-## Sourcecode.java:
 ```
 import java.util.*;
 public class Demo
