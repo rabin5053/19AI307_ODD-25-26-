@@ -25,8 +25,6 @@ To write a Java program that demonstrates the use of variables, data types, oper
 
 ## PROGRAM:
 
-
-## Sourcecode.java:
 ```
 import java.util.*;
 public class Main
