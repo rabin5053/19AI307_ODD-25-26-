@@ -50,15 +50,7 @@ d. Print the message: [PlayerName] accessed Master Power Switch. Total accesses 
 
 
 ## PROGRAM:
- ```
-/*
-Program to implement a SOLID Principles in Java Program
-Developed by: N.NAVYA SREE
-RegisterNumber: 212223040138
-*/
-```
 
-## SOURCE CODE:
 
 ```
 import java.util.*;
