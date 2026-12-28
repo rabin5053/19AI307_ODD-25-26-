@@ -31,15 +31,7 @@ To write a Java program that initializes object variables using a constructor an
 
 
 ## PROGRAM:
- ```
-/*
-Program to implement a Variable scope and Constructor using Java
-Developed by: N.NAVYA SREE
-Register Number:212223040138
-*/
-```
 
-## SOURCE CODE:
 
 ```
 import java.util.Scanner;
